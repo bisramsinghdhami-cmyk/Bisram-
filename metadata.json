@@ -1,0 +1,6 @@
+{
+  "name": "MedDoseOfficial",
+  "description": "Your Medical Study Partner — Simple, short, easy-to-remember, exam-focused medical education platform for Nepalese and international medical students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
